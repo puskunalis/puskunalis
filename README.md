@@ -1,6 +1,6 @@
 ## Hi, I'm Vilius 👋
 
-Platform / SRE engineer at [Vinted](https://github.com/vinted). I keep large Kubernetes platforms boring - ArgoCD, Argo Workflows, Terraform, Chef, Jenkins, monitoring, and the glue that holds them together.
+I'm a Platform / SRE engineer. I keep large Kubernetes platforms boring - ArgoCD, Argo Workflows, Terraform, Chef, Jenkins, monitoring, and the glue that holds them together.
 
 🎓 BSc in Software Engineering, Vilnius University (2020-2024).
 
